@@ -31,7 +31,6 @@
 /.idea/
 /.swiftpm
 /.vs/
-/.vscode/
 /nppBackup
 
 
@@ -144,3 +143,4 @@ poetry.toml
 # emscripten
 a.out.*
 .github/
+node_modules
